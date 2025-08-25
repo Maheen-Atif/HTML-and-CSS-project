@@ -292,3 +292,34 @@ footer{
         font-size: 40px;
     }
 }
+@media (max-width:500px){
+    .icons img{
+        width: 7%;
+        height: auto;
+        gap: 2px;
+    }
+    .build{
+        text-align: center;
+    }
+    .lastsection{
+        text-align: center;
+        margin: 5px;
+    }
+    .lastsection h3{
+        font-size: 16px;
+    }
+    .build h1{
+        font-size: 25px;
+
+    }
+    .build p{
+        font-size: 19px;
+    }
+    
+
+}
+@media (max-width:440px){
+    .btn-container{
+        text-align: center;
+    }
+}
