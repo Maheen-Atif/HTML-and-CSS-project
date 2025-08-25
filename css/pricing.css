@@ -4,13 +4,6 @@
     box-sizing: border-box;
 }
 
-.main {
-    margin: 30px;
-
-    border-radius: 10px;
-    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
-}
-
 .titlebar {
     background-color: gainsboro;
     width: 100%;
